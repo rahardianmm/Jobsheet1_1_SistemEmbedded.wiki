@@ -1,7 +1,9 @@
 # DOKUMENTASI
 
 _Receiver_
+
 ![JOB 1_1_2-B](https://user-images.githubusercontent.com/118638741/210977890-61d2fcdc-0fab-4262-9c96-f228b4d0a455.gif)
+
 
 _Sender_
 
